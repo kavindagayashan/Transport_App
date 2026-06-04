@@ -1,0 +1,42 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Go coverage
+*.out
+coverage.out
+
+# Build folders
+bin/
+dist/
+build/
+
+# Air live reload
+tmp/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vendor (optional)
+# vendor/
+
+# Generated binaries
+koombiyo_transport
